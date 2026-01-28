@@ -16,10 +16,10 @@ calcular.addEventListener('click', ()=>{
     let tensao = 0.0
 
     tensao = verTensao(resistencia, corrente)
-    console.log(`A tensão é de: ${tensao.toFixed(2)}v `)
+    console.log(`A tensão é de: ${tensao.toFixed(3)}v `)
 
     resposta.innerHTML = ''
-    resposta.innerHTML += `A tensão é de: ${tensao.toFixed(2)}v `
+    resposta.innerHTML += `A tensão é de: ${tensao.toFixed(3)}v `
     resposta.innerHTML += '<hr>'
 })
 
