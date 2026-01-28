@@ -1,0 +1,17 @@
+body{
+    text-align: center;
+    background-color: rgb(218, 110, 192);
+    color: white;
+    font-size: 1.3rem;
+}
+
+input, button{
+    background-color: black;
+    border-radius: 4px;
+    color: white;
+    text-align: center;
+    padding: 4px 4px;
+    font-family: 'Lucida Sans'
+    
+    
+}
